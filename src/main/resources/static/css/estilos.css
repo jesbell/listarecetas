@@ -1,0 +1,19 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    background: #050000;
+    color: aliceblue;
+}
+
+h1 {
+    color: #abcc76;
+}
+
+ul {
+    list-style: square;
+}
+
+a {
+    text-decoration: none;
+    color: rgb(116, 116, 255);
+}
